@@ -1,0 +1,4 @@
+node_modules/
+my-site/tailwindcss/package.json
+my-site/tailwindcss/package-lock.json
+.DS_Store
