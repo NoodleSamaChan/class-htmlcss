@@ -1,0 +1,206 @@
+/*
+  ***************************************************
+  Nom ......... : feuille_style.css
+  Rôle ........ : feuille de style de l'exercice 3.1 - Partie 1
+  Auteur ...... : Luna Ferraraccio
+  Version ..... : V0.1 du 19/11/2026
+  Licence ..... : réalisé dans le cadre du cours HTML & CSS
+  Usage ....... : liée à index_duplique.html
+  ***************************************************
+*/
+
+/* Définition de la couleur de fond et la couleur du texte */
+body {
+    background-color : #EDE7D6;
+    color: #B8202F;
+}
+
+/* Je spécifie le font de la section */
+.evidence {
+    color: #B8202F;
+    font-family: Anton;
+
+}
+
+/* Le style du menu, très simple */
+div.navigation ul {  
+  list-style-type: none;
+  margin: 0;
+  padding: 0;}
+
+/* Je précise le font ici car ma section highlight est dans la section caracteristiques qui elle définit le texte avec un font différent */
+.highlight {
+    font-family: Anton;
+}
+
+/* avec le clamp ici, j'ai essayé de rendre cette section responsive, cela a bien marché */
+.main_highlight {
+    font-family: Anton;
+    font-size: clamp(4rem, 24vw, 20rem);
+    letter-spacing: 0.25em;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    border: 0px;
+    margin: 0px;
+    padding-left: 0.25em;
+    
+}
+
+/* Je stylise ici un bandeau rouge que j'ai également tenté de rendre responsive */
+.second_highlight {
+    background-color: #B8202F;
+    color: #EDE7D6;
+    font-family: Anton;
+    font-size: clamp(1rem, 24vw, 4rem);
+    letter-spacing: 0.25em;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    text-align: justify;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+    border-radius: 100px;
+}
+
+/* Une section de plus que j'ai tenté de rendre responsive grâce au clamp */
+p.caracteristiques {
+    font-family: Anton;
+    font-size: clamp(1rem, 80vw, 2rem);
+    letter-spacing: 0.25em;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px;
+    border: 0px;
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0.25em;
+}
+
+/* Je stylise ici les parties texte de mon site */
+div.presentation {
+    font-family: Inter;
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* Section sans flex : ici le float fonctionne, le texte entoure l'image (dans un conteneur flex, float est ignoré) */
+div.presentation_float {
+    font-family: Inter;
+    margin-top: 0px;
+    padding: 10px;
+
+}
+
+/* clear: both empêche la section vidéo de remonter à côté de l'image flottante de la section précédente */
+div.presentation_no_flex {
+    font-family: Inter;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    clear: both;
+}
+
+/* Cette section est là pour définir le comportement de mes photos que je souhaite positionner à gauche de mon texte */
+.left_photo {
+    float:left;
+    padding: 0px;
+    border: 0px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 30px;
+    margin-bottom: 0px;
+    flex: none;
+    object-fit: cover;
+    border-radius: 25px;
+    height: 500px;
+}
+
+/* La figure flotte à gauche, le texte qui suit l'entoure */
+.left_photo_small {
+    float: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 30px;
+    margin-bottom: 0px;
+}
+
+.left_photo_small img {
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+/* Cette fois-ci, l'image sera à droite */
+.right_photo {
+    float:right;
+    padding: 0px;
+    border: 0px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 30px;
+    margin-bottom: 0px;
+    flex: none;
+    object-fit: cover;
+    border-radius: 25px;
+    height: 450px;
+}
+
+/* Je spécifie que je souhaite que les légendes des photos soient centrées */
+figcaption {
+    text-align: center;
+}
+
+/* Je stylise ici mon tableau */
+.tableau {
+    color : #EDE7D6;
+    background-color: #B8202F;
+    border-radius: 25px;
+    width: 70%;
+    height: 50%;
+    text-align: center;
+    border: 0px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-spacing: 20px;
+    border-collapse: separate;
+}
+/* Et ici ma liste */
+.liste {
+    color : #EDE7D6;
+    background-color: #B8202F;
+    border-radius: 25px;
+    width: 70%;
+    height: 50%;
+    border: 0px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 30px;
+}
+/* Je souhaite que la vidéo soit centrée */
+.video {
+    width: 760px;
+    max-width: 100%;  
+    display: block;
+    margin-left: auto;  
+    margin-right: auto;   
+    border-radius: 50px;
+    overflow: hidden;
+}
