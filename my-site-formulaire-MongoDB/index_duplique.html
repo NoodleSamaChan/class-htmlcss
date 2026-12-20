@@ -1,0 +1,141 @@
+<!--
+  ***************************************************
+  Nom ......... : index_duplique.html
+  Rôle ........ : page html de l'exercice 3.1 - dupliquée pour l'exercice 5.1
+  Auteur ...... : Luna Ferraraccio
+  Version ..... : V0.2 du 18/12/2026
+  Licence ..... : réalisé dans le cadre du cours HTML & CSS
+  Usage ....... : ouvrir dans un navigateur ainsi que dans un éditeur de texte
+  ***************************************************
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Okami, l'Akita Inu</title>
+  <meta name="description" content="Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami, l'Akita Inu">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="akita, Okami, paris 8, html, css, akita inu, japan, dog, hachi, hachiko">
+  <link rel="canonical" href="https://class-htmlcss.gamer.free/">
+
+  <meta property="og:url" content="https://class-htmlcss.gamer.free/">
+  <meta property="og:title" content="Découvrez Okami, l'Akita Inu">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami">
+  <meta property="og:site_name" content="Okami, l'Akita Inu">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://class-htmlcss.gamer.free/images/okami_pp.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Découvrez Okami, l'Akita Inu",
+    "description": "Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami",
+    "inLanguage": "fr",
+    "url" : "https://class-htmlcss.gamer.free/"
+  }
+  
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="feuille_style.css">
+</head>
+<body>
+  <!--Je crée une section spéciale pour la navigation-->
+  <div class="navigation">  
+  <ul>
+    <li><a href="http://localhost:8888/my-site/index.html">Page d'accueil non stylisée</a></li>
+    <li><a href="http://localhost:8888/my-site/forms.php">Livre d'or</a></li>
+    <li><a href="http://localhost:8888/my-site/tailwindcss/src/index_tailwind.html">Page d'accueil stylisée avec Tailwind</a></li>
+    <li><a href="http://localhost:8888/my-site/forms_mongo.php">Livre d'or (MongoDB)</a></li>
+  </ul>
+  </div>
+  <!--Cette section est plus à but stylistique, Main-highlight est le titre principal,
+  Le second_highlight est principalement un bandeau rouge pour donner un pop de couleur au site-->
+  <h1 class="main_highlight">OKAMI</h1>
+  <p class="caracteristiques"><span>AKITA INU</span><span>X</span><span>FIDÈLE</span><span>X</span><span>TÊTU</span></p>
+  <h3 class="second_highlight">·L'AKITA INU·</h3>
+  <!--Cette division crée une première section. Au sein de cette section, il y a des enfants, l'image et le texte (qui a son propre div)
+  cela me permet de mettre les deux côte à côte. La même logique est appliquée aux deux sections suivantes.-->
+  <div class="presentation">
+    <img src="images/okami_pp.png" alt="Le véritable Okami" class="left_photo">
+    <div><p><span class="evidence">Bonjour, je m'appelle Okami, je suis un chien de race <a href="https://fr.wikipedia.org/wiki/Akita_(chien)">Akita Inu</a></span>. </p> 
+      <p> La race des Akita est originaire de la région japonaise du même nom. C'est une région nordique avec beaucoup de neige, nous sommes donc équipés pour supporter le froid. 
+      Je suis né non loin du Mans, en Sarthe, mais j'ai vite déménagé dans le sud de la France, à Marseille, quand j'ai été adopté. </p> 
+      <p> Voici quelques informations à mon propos :</p> 
+    <br>
+    <table class="tableau">
+      <tr class="highlight">
+        <th>Anniversaire</th>
+        <th>Poids</th>
+        <th>Robe</th>
+      </tr>
+      <tr>
+        <td>01/10/2024</td>
+        <td>33 kg</td>
+        <td>Sable</td>
+      </tr>
+    </table>
+    </div>
+  </div>
+  <div class="presentation">
+    <div>
+    <p>J'ai un frère et une soeur, mais je ne suis plus en contact avec eux, j'espère qu'ils mènent une belle vie !</p>
+    <p>Voici une liste, non exhaustive, de ce que j'aime :</p>
+    <ul class="liste">
+      <li>Manger
+        <ul>
+          <li>Les nerfs de boeuf</li>
+          <li>Le canard séché</li>
+          <li>Les yaourts</li>
+          <li>La pizza</li>
+        </ul>
+      </li>
+      <li>Me reposer
+        <ul>
+          <li>Faire des pauses pour contempler mon environnement pendant la balade</li>
+          <li>Dormir</li>
+        </ul>
+      </li>
+      <li>Jouer
+        <ul>
+          <li>Jouer avec mon copain Teto</li>
+          <li>Partir en expédition avec mon copain Teto</li>
+          <li>Jouer à la bagarre avec mes maîtres</li>
+        </ul>
+      </li>  
+    </ul>
+    </div>
+    <figure>  
+      <img src="images/okami_bb.png" alt="3 Akita Inu chiots" class="right_photo">
+      <figcaption>Fig.1 - Je suis le plus grand des trois, sur la droite</figcaption>
+    </figure>
+  </div>
+  <div class="presentation_float">
+    <figure class="left_photo_small">  
+      <img src="images/hachiko.jpg" alt="Statue d'Hachiko à la station de Shibuya">
+      <figcaption>Fig.2 - La statue de Hachiko présente à la station de Shibuya</figcaption>
+    </figure>  
+    <div>
+      <p>La race des Akita a largement été démocratisée aux yeux du public grâce à l'histoire de 
+        <a href="https://fr.wikipedia.org/wiki/Hachik%C5%8D" target="_blank">Hachikou</a>, 
+        l'Akita qui a loyalement attendu son maître pendant des années à la gare de Shibuya. 
+        Son maître est malheureusement décédé au travail, mais Hachi a attendu son retour à la gare jusqu'à son dernier souffle.</p>
+      <p>Un film a même été réalisé sur cette histoire, il s'appelle <a href="https://fr.wikipedia.org/wiki/Hatchi" target="_blank">Hachi</a>, 
+        Richard Gere joue dedans, mais attention avant de le regarder, il est assez triste.</p>
+      <p>Il ne sera pas surprenant d'apprendre que nous sommes connus pour notre loyauté. 
+        Nous sommes également généralement perçus comme intelligents, mais très têtus. 
+        Nous faisons ce que nous voulons faire avant de faire ce que notre maître nous demande.</p>
+    </div>
+  </div>
+  <div class="presentation_no_flex">
+    <p>Voici une vidéo retraçant mes expéditions et missions dans les mystérieuses Calanques marseillaises :</p>
+    
+      <video controls class="video">
+        <source src="videos/okami_vid.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+      </video>
+  </div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!--
+  ***************************************************
+  Nom ......... : index_tailwind.html
+  Rôle ........ : page html de l'exercice 3.1 - Partie 2, incluant le framework Tailwind
+  Auteur ...... : Luna Ferraraccio
+  Version ..... : V0.4 du 27/11/2026
+  Licence ..... : réalisé dans le cadre du cours HTML & CSS
+  Usage ....... : ouvrir dans un navigateur, sur portable ainsi que dans un éditeur de texte
+  ***************************************************
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="output.css">
+  <title>Okami, l'Akita Inu</title>
+  <meta name="description" content="Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami, l'Akita Inu">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="akita, Okami, paris 8, html, css, akita inu, japan, dog, hachi, hachiko">
+  <link rel="canonical" href="https://class-htmlcss.gamer.free/">
+
+  <meta property="og:url" content="https://class-htmlcss.gamer.free/">
+  <meta property="og:title" content="Découvrez Okami, l'Akita Inu">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami">
+  <meta property="og:site_name" content="Okami, l'Akita Inu">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://class-htmlcss.gamer.free/images/okami_pp.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Découvrez Okami, l'Akita Inu",
+    "description": "Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami",
+    "inLanguage": "fr",
+    "url" : "https://class-htmlcss.gamer.free/"
+  }
+  </script>
+</head>
+<!--Je définis les couleurs (couleur du background et la couleur du texte) sur le body-->
+<body class="bg-orange-200 text-emerald-950">
+  <!--J'ai rajouté une section main pour limiter la largeur du contenu (max-w-6xl) et le centrer (mx-auto)-->
+  <main class="max-w-6xl mx-auto px-4 md:px-8 py-8 md:py-12">
+    <nav class="bg-orange-200 text-emerald-950">
+      <ul class="flex flex-col sm:flex-row gap-2 sm:gap-6 max-w-4xl mx-auto px-4 py-3">
+        <li><a href="http://localhost:8888/my-site/index.html">Page d'accueil de base</a></li>
+        <li><a href="http://localhost:8888/my-site/index_duplique.html">Page d'accueil stylisée</a></li>
+        <li><a href="http://localhost:8888/my-site/forms.php">Livre d'or</a></li>
+        <li><a href="http://localhost:8888/my-site/forms_mongo.php">Livre d'or (MongoDB)</a></li>
+      </ul>
+    </nav>
+    <h1 class="text-3xl md:text-5xl font-bold text-center my-6">Okami, l'Akita Inu</h1>
+    <!--Les "flex" ici permettent aux éléments d'être côte à côte, et le "md", "flex-col" et "md:flex-row" sont ce qui rend le site responsive. 
+      Sur tailwind, la base est pensée pour les mobiles, et nous allons ensuite vers des écrans de plus en plus grands, 
+      indiquant au site comment se comporter selon la taille de l'écran. Dans ces sections, je crée deux enfants afin qu'ils puissent être mis côte à côte.
+      Il y a donc l'enfant image et l'enfant contenant les textes.-->
+    <div class="flex flex-col md:flex-row gap-6 items-center mb-8">
+      <!--Ici je rends les bords de l'image ronds et je lui dis qu'elle doit prendre 1/3 de 
+        l'espace en comparaison de l'élément de texte à partir de 768px (le "md"). Les 3 sections suivent la même logique-->
+      <img class="rounded-lg md:w-1/3" src="../../images/okami_pp.png" alt="Le véritable Okami">
+      <div class="md:w-2/3">
+        <!--Tous les paragraphes ont cette même class, c'est pour créer de l'espace entre eux et donner un côté plus aéré-->
+        <p class="mb-4">Bonjour, je m'appelle Okami, je suis un chien de race <a class="text-blue-600 underline" href="https://fr.wikipedia.org/wiki/Akita_(chien)">Akita Inu</a>.</p>
+        <p class="mb-4">La race des Akita est originaire de la région japonaise du même nom. 
+          C'est une région nordique avec beaucoup de neige, nous sommes donc équipés pour supporter le froid.</p>
+        <p class="mb-4">Je suis né non loin du Mans, en Sarthe, mais j'ai vite déménagé dans le sud de la France, à Marseille, quand j'ai été adopté.</p>
+        <p class="mb-4">J'ai un frère et une soeur, mais je ne suis plus en contact avec eux, j'espère qu'ils mènent une belle vie !</p>
+        <p class="mb-4">Voici quelques informations à mon propos :</p>
+        <!--Je mets en forme le tableau de façon à ce qu'il puisse avoir une barre de défilement horizontale si l'écran est plus petit que le tableau-->
+        <div class="overflow-x-auto">
+          <!--Je définis le style des bordures-->
+          <table class="w-full border border-orange-700 text-left">
+            <tr class="bg-stone-200">
+              <th class="p-2 border border-orange-700">Anniversaire</th>
+              <th class="p-2 border border-orange-700">Poids</th>
+              <th class="p-2 border border-orange-700">Robe</th>
+            </tr>
+            <tr>
+              <td class="p-2 border border-orange-700">01/10/2024</td>
+              <td class="p-2 border border-orange-700">33 kg</td>
+              <td class="p-2 border border-orange-700">Sable</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+    <!--j'ajoute ici le flex-row-reverse pour inverser la place de l'image et le texte par rapport à la section précédente et suivante-->
+    <div class="flex flex-col md:flex-row-reverse gap-6 items-center mb-8">
+      <figure class="md:w-1/3">  
+        <img class="rounded-lg" src="../../images/okami_bb.png" alt="3 Akita Inu chiots">
+        <figcaption>Fig.1 - Je suis le plus grand des trois, sur la droite</figcaption>
+      </figure>  
+      <div class="md:w-2/3">
+        <p class="mb-4">Voici une liste, non exhaustive, de ce que j'aime :</p>
+        <ul class="list-disc pl-6">
+          <li>Manger
+            <ul class="list-[circle]">
+              <li>Les nerfs de boeuf</li>
+              <li>Le canard séché</li>
+              <li>Les yaourts</li>
+              <li>La pizza</li>
+            </ul>
+          </li>
+          <li>Me reposer
+            <ul class="list-[circle]">
+              <li>Faire des pauses pour contempler mon environnement pendant la balade</li>
+              <li>Dormir</li>
+            </ul>
+          </li>
+          <li>Jouer
+            <ul class="list-[circle]">
+              <li>Jouer avec mon copain Teto</li>
+              <li>Partir en expédition avec mon copain Teto</li>
+              <li>Jouer à la bagarre avec mes maîtres</li>
+            </ul>
+          </li>  
+        </ul>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row gap-6">
+      <figure class="w-full md:w-1/3">  
+        <img class="rounded-lg" src="../../images/hachiko.jpg" alt="Statue d'Hachiko à la station de Shibuya">
+        <figcaption>Fig.2 - La statue de Hachiko présente à la station de Shibuya</figcaption>
+      </figure>  
+      <div class="md:w-2/3">
+        <p class="mb-4">La race des Akita a largement été démocratisée aux yeux du public grâce à l'histoire de 
+          <!--Je rajoute une mention pour mettre les liens en évidence-->
+          <a class="text-blue-600 underline" href="https://fr.wikipedia.org/wiki/Hachik%C5%8D" target="_blank">Hachikou</a>, 
+          l'Akita qui a loyalement attendu son maître pendant des années à la gare de Shibuya. 
+          Son maître est malheureusement décédé au travail, mais Hachi a attendu son retour à la gare jusqu'à son dernier souffle.</p>
+        <p class="mb-4">Un film a même été réalisé sur cette histoire, il s'appelle <a class="text-blue-600 underline" href="https://fr.wikipedia.org/wiki/Hatchi" target="_blank">Hachi</a>, 
+          Richard Gere joue dedans, mais attention avant de le regarder, il est assez triste.</p>
+        <p class="mb-4">Il ne sera pas surprenant d'apprendre que nous sommes connus pour notre loyauté. 
+          Nous sommes également généralement perçus comme intelligents, mais très têtus. 
+          Nous faisons ce que nous voulons faire avant de faire ce que notre maître nous demande.</p>
+        </div>
+    </div>
+    <p class="mb-4">Voici une vidéo retraçant mes expéditions et missions dans les mystérieuses Calanques marseillaises :</p>
+    <video controls class="w-full rounded-lg">
+      <source src="../../videos/okami_vid.mp4" type="video/mp4">
+      Your browser does not support HTML video.
+    </video>
+  </main>
+</body>
+</html>

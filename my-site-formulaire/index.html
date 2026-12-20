@@ -1,0 +1,128 @@
+<!--
+  ***************************************************
+  Nom ......... : index.html
+  Rôle ........ : page html de l'exercice 2.1 - dupliquée pour l'exercice 5.1
+  Auteur ...... : Luna Ferraraccio
+  Version ..... : V0.2 du 18/12/2026
+  Licence ..... : réalisé dans le cadre du cours HTML & CSS
+  Usage ....... : ouvrir dans un navigateur ainsi que dans un éditeur de texte
+  ***************************************************
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Okami, l'Akita Inu</title>
+  <!--J'ai tout d'abord décidé d'utiliser de la métadonnée standard-->
+  <meta name="description" content="Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami, l'Akita Inu">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="akita, Okami, paris 8, html, css, akita inu, japan, dog, hachi, hachiko">
+  <link rel="canonical" href="https://class-htmlcss.gamer.free/">
+
+  <!--En plus de cela, j'ai fait le choix d'inclure Open Graph Data en plus de mes métadonnées standard-->
+  <meta property="og:url" content="https://class-htmlcss.gamer.free/">
+  <meta property="og:title" content="Découvrez Okami, l'Akita Inu">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami">
+  <meta property="og:site_name" content="Okami, l'Akita Inu">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://class-htmlcss.gamer.free/images/okami_pp.png">
+
+  <!--Et enfin les métadonnées au format LD-JSON, comme demandé dans le cours-->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Découvrez Okami, l'Akita Inu",
+    "description": "Cette page est le rendu de mon devoir au sein de la faculté d'informatique de Paris8, dédiée à mon chien Okami",
+    "inLanguage": "fr",
+    "url" : "https://class-htmlcss.gamer.free/"
+  }
+  </script>
+</head>
+<body>
+  <ul>
+    <li><a href="http://localhost:8888/my-site/index_duplique.html">Page d'accueil stylisée</a></li>
+    <li><a href="http://localhost:8888/my-site/tailwindcss/src/index_tailwind.html">Page d'accueil stylisée avec Tailwind</a></li>
+    <li><a href="http://localhost:8888/my-site/forms.php">Livre d'or</a></li>
+  </ul>
+  <!--J'ai décidé de dédier mon projet à mon chien Okami, duquel je m'emploie à faire la présentation ici-->
+  <h1>Okami, l'Akita Inu</h1>
+  <!--Je décide de délimiter une idée principale = un paragraphe, j'en profite pour inclure mon premier lien ici-->
+  <p>Bonjour, je m'appelle Okami, je suis un chien de race <a href="https://fr.wikipedia.org/wiki/Akita_(chien)">Akita Inu</a>.</p>
+  <!--J'inclus ma première image, je décide de mettre un attribut alt pour les lecteurs de navigateur-->
+  <img src="images/okami_pp.png" alt="Le véritable Okami">
+  <p>La race des Akita est originaire de la région japonaise du même nom. 
+    C'est une région nordique avec beaucoup de neige, nous sommes donc équipés pour supporter le froid.</p>
+  <p>Je suis né non loin du Mans, en Sarthe, mais j'ai vite déménagé dans le sud de la France, à Marseille, quand j'ai été adopté.</p>
+  <p>J'ai un frère et une soeur, mais je ne suis plus en contact avec eux, j'espère qu'ils mènent une belle vie !</p>
+  <!--Lors du cours, je découvre l'élément figure qui me permet d'inclure une légende à mon image, je souhaite donc en faire l'essai ici. -->
+  <figure>  
+    <!--Je n'oublie pas l'attribut alt pour les lecteurs d'écrans-->
+    <img src="images/okami_bb.png" alt="3 Akita Inu chiots">
+    <figcaption>Fig.1 - Je suis le plus grand des trois, sur la droite</figcaption>
+  </figure>  
+  <p>Voici quelques informations à mon propos :</p>
+  <!--Je m'essaie à la création d'un tableau, je n'ai pas pu changer son style malgré le manque de lisibilité que cela apporte, il faudra le faire en CSS-->
+  <table>
+    <tr>
+      <th>Anniversaire</th>
+      <th>Poids</th>
+      <th>Robe</th>
+    </tr>
+    <tr>
+      <td>01/10/2024</td>
+      <td>33 kg</td>
+      <td>Sable</td>
+    </tr>
+  </table>
+  <!--Je mets dans ce paragraphe le deuxième lien. Je souhaite cette fois inclure l'option target="_blank" 
+  pour lui demander d'ouvrir le lien dans une nouvelle fenêtre ou onglet-->
+  <p>La race des Akita a largement été démocratisée aux yeux du public grâce à l'histoire de 
+    <a href="https://fr.wikipedia.org/wiki/Hachik%C5%8D" target="_blank">Hachikou</a>, 
+    l'Akita qui a loyalement attendu son maître pendant des années à la gare de Shibuya. 
+    Son maître est malheureusement décédé au travail, mais Hachi a attendu son retour à la gare jusqu'à son dernier souffle.</p>
+  <figure>  
+    <img src="images/hachiko.jpg" alt="Statue d'Hachiko à la station de Shibuya">
+    <figcaption>Fig.2 - La statue de Hachiko présente à la station de Shibuya</figcaption>
+  </figure>  
+  <p>Un film a même été réalisé sur cette histoire, il s'appelle <a href="https://fr.wikipedia.org/wiki/Hatchi" target="_blank">Hachi</a>, 
+    Richard Gere joue dedans, mais attention avant de le regarder, il est assez triste.</p>
+  <p>Il ne sera pas surprenant d'apprendre que nous sommes connus pour notre loyauté. 
+    Nous sommes également généralement perçus comme intelligents, mais très têtus. 
+    Nous faisons ce que nous voulons faire avant de faire ce que notre maître nous demande.</p>
+  <p>Voici une liste, non exhaustive, de ce que j'aime :</p>
+  <!--Ici, j'expérimente avec les listes, je fais volontairement la liste principale et des sous-listes pour jouer avec les effets des puces-->
+  <ul>
+    <li>Manger
+      <ul>
+        <li>Les nerfs de boeuf</li>
+        <li>Le canard séché</li>
+        <li>Les yaourts</li>
+        <li>La pizza</li>
+      </ul>
+    </li>
+    <li>Me reposer
+      <ul>
+        <li>Faire des pauses pour contempler mon environnement pendant la balade</li>
+        <li>Dormir</li>
+      </ul>
+    </li>
+    <li>Jouer
+      <ul>
+        <li>Jouer avec mon copain Teto</li>
+        <li>Partir en expédition avec mon copain Teto</li>
+        <li>Jouer à la bagarre avec mes maîtres</li>
+      </ul>
+    </li>  
+  </ul>
+  <p>Voici une vidéo retraçant mes expéditions et missions dans les mystérieuses Calanques marseillaises :</p>
+  <!--Enfin, j'inclus l'élément vidéo demandé, je décide d'ajouter l'attribut "controls" 
+  afin de permettre aux utilisateurs de naviguer confortablement dans la vidéo.-->
+  <video controls>
+    <source src="videos/okami_vid.mp4" type="video/mp4">
+    Your browser does not support HTML video.
+  </video>
+</body>
+</html>
